@@ -1,4 +1,4 @@
-# LoadSymbol
+## LoadSymbol
 
 Creates e new keyword inside interpreter.
 
