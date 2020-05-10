@@ -1,5 +1,7 @@
 # LoadSymbol
 
+Creates e new keyword inside interpreter.
+
 ```csharp
 public class Program
 {
