@@ -28,7 +28,7 @@ public class Program
         Thinbasic.LoadSymbol("MyNewFunction1", (int) Enums.ReturnType.None, Marshal.GetFunctionPointerForDelegate(del1), Enums.ForceOverWrite);
         Thinbasic.LoadSymbol("MyNewFunction2", (int)Enums.ReturnType.None, Marshal.GetFunctionPointerForDelegate(del2), Enums.ForceOverWrite);
 
-        Thinbasic.Release(0);
+        Thinbasic.Release(hThin);
     }
 }
 ```
@@ -63,7 +63,7 @@ public class Program
         Thinbasic.LoadSymbolEx("MyNewFunction1", (int) Enums.ReturnType.None, Marshal.GetFunctionPointerForDelegate(del1), Enums.ForceOverWrite, "MyNewFunction1Syntax", "MyNewFunction1Help");
         Thinbasic.LoadSymbolEx("MyNewFunction2", (int)Enums.ReturnType.None, Marshal.GetFunctionPointerForDelegate(del2), Enums.ForceOverWrite, "MyNewFunction1Syntax", "MyNewFunction1Help");
 
-        Thinbasic.Release(0);
+        Thinbasic.Release(hThin);
     }
 }
 ```
