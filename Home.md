@@ -35,6 +35,6 @@ int callingProgram = (int)Enums.CallingProgram.GUI;
 
 int hThinbasic = Thinbasic.Init(0, 0, "thinbasic");
 int result = Thinbasic.Run(hThinbasic, scriptBuffer, bufferType, 0, 0, 0, 0, callingProgram, 0);
-Thinbasic.Release(0);
+Thinbasic.Release(hThinbasic);
 ```
 
