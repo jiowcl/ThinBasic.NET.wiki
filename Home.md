@@ -1,4 +1,8 @@
+# Home  
+
 Welcome to the ThinBasic.NET wiki!
+
+## Quick Start  
 
 Load a ThinBasic script from file.
 
